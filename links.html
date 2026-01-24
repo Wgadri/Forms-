@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Forms</title>
+</head>
+<body>
+        <form action="/register" method="post">
+            <h2>Restaurant Forms</h2>
+
+            <!-- Full name-->
+           <label for="Fullname">Full name</label>
+           <input type="Text"  id="Fullname" >
+           <br><br><br>
+
+           <!-- Email-->
+           <label for="Email">Email address</label>
+           <input type="Email" value="" >
+           <br><br><br>
+
+           <!--radio-->
+           <h3>Select your gender</h3>
+
+           <input type="radio"  id="male"  name="gender">
+           <label for="Male">Male</label><br>
+
+           <input type="radio" id="Female" name="gender">
+           <label for="Female">Female</label><br>
+
+           <input type="radio"  id="Others" name="gender">
+           <label for="others">Others</label><br>
+
+
+           <!--Select(dropdown box)-->
+
+           <h3>Please rate our services</h3>
+
+           <select name="Feedback" >
+            <option value="5">Excellent</option>
+           <option value="4">Very good</option>
+           <option value="3">Good</option>
+           <option value="2">Poor</option>
+           <option value="1">Very Poor</option>
+           </select>
+
+
+           <!--Checkbox-->
+
+           <h3>What is your favorite food on our menu?</h3>
+
+           <input type="Checkbox"  >
+           <label for="food">Jollof Rice</label><br>
+
+           <input type="Checkbox" >
+           <label for="food">Rice with stew</label><br>
+
+           <input type="Checkbox" >
+           <label for="food">Banku with all kinds of soup</label><br>
+
+           <input type="Checkbox" >
+           <label for="food">Fufu with all kinds of soup</label><br>
+
+           <input type="Checkbox" >
+           <label for="food">Rice ball with soup</label><br>
+
+           <input type="Checkbox"   >
+           <label for="food">Yam and Plantain</label><br><br><br>
+
+        <table border="2">
+            <h3>You Can Check Our Menu</h3>
+            <br>
+            <thead>
+                <td>Food</td>
+                <td>Cost</td>
+            </thead>
+            <tr>
+                <td>Jollof Rice</td>
+                <td>$500</td>
+            </tr>
+            <tr>
+                <td>Rice with stew</td>
+                <td>$450</td>
+            </tr>
+            <tr>
+                <td>Banku with soup</td>
+                <td>$470</td>
+            </tr>
+            <tr>
+                <td>Rice Ball with soup</td>
+                <td>$500</td>
+            </tr>
+            <tr>
+                <td>Fufu with soup</td>
+                <td>$550</td>
+            </tr>
+            <tr>
+                <td>Yam and Plantain</td>
+                <td>$480</td>
+            </tr>
+        </table>
+        <br><br><br>
+
+
+        <button type="button" >Submit</button>
+        </form>
+    </body>
+</html>
